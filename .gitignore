@@ -1,0 +1,13 @@
+# Archivos temporales de Python, Jupyter y Office
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*
+desktop.ini
+
+# Bases de datos crudas pesadas (superan o saturan el límite de 100 MB en GitHub)
+fallecidos_sinadef.csv
+RENIPRESS_2026_v8.csv
+RECLAMOS_*.xlsx
+Datos_ENDES/
+*.zip
